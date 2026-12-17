@@ -1,0 +1,1 @@
+Official documentation for TermTint, a lightweight, zero-dependency Python library for terminal colors, text styling, reusable styles, semantic themes, ANSI utilities, and terminal capability detection.
